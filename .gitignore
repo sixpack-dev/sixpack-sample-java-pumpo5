@@ -1,0 +1,41 @@
+# Build output
+target/
+build/
+out/
+
+# Maven wrapper jar is required in repo
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE/editor
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Java IDE metadata
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Local configuration/secrets
+config/*
+!config/.gitkeep
+!config/oauth.properties.example
+!config/selenoid/
+!config/selenoid/browsers.json
