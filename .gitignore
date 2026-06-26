@@ -34,8 +34,7 @@ out/
 Thumbs.db
 
 # Local configuration/secrets
+.local/
 config/*
 !config/.gitkeep
 !config/oauth.properties.example
-!config/selenoid/
-!config/selenoid/browsers.json
